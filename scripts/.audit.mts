@@ -1,9 +1,0 @@
-import {readFileSync,readdirSync} from 'node:fs';import {createPublicClient,http} from 'viem';import {hashDelegation} from '@agenticprimitives/delegation';import {wireToDelegation} from '@agenticprimitives/a2a';
-const K='/tmp/claude-1000/s/671278983840/scratchpad/kv/',c=createPublicClient({transport:http('http://localhost:18545')});
-const OLD={dm:'0x3BBeCcC7a52E1CE04a3BF7E7404D3BCBF566C490',v:'0x0B4B34b21a4E396489344cDFEe1d15F3EDE7AE4E'},NEW={dm:'0xce989BAc7A99F33d4101768F2B09AeA2a1358345',v:'0x325a3E9b40687d4Ef96Aa7637317739924598af1'};
-const abi=[{type:'function',name:'isValidSig',stateMutability:'view',inputs:[{type:'address'},{type:'bytes32'},{type:'bytes'}],outputs:[{type:'bool'}]}] as const;
-const S='0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc' as const;
-const w:[string,any][]=[];for(const f of readdirSync(K)){if(f.startsWith('wire_'))w.push([f.slice(5,15),JSON.parse(readFileSync(K+f,'utf8'))]);if(f.startsWith('cast-m')){const d=JSON.parse(readFileSync(K+f,'utf8'));for(const [n,p] of Object.entries<any>(d.parts))w.push([n,p.wire],[n+' standing',p.standing?.wire])}}
-await Promise.all(w.map(async([n,x])=>{if(!x)return;const d=wireToDelegation(x);const t=d.caveats.find((q:any)=>/5A11D8ff|76dF0b72/i.test(q.enforcer));const end=t?new Date(Number(BigInt('0x'+t.terms.slice(-64)))*1000).toISOString().slice(0,10):'other-enforcer '+d.caveats[0]?.enforcer.slice(0,8);
-const s=async(g:typeof OLD)=>{try{return await c.readContract({address:g.v as any,abi,functionName:'isValidSig',args:[d.delegator as any,hashDelegation(d,34348,g.dm as any),d.signature as any]})}catch(e:any){return 'err'}};
-const [o,nw,i]=await Promise.all([s(OLD),s(NEW),c.getStorageAt({address:d.delegator as any,slot:S})]);console.log(n.padEnd(26),d.delegator.slice(0,10),'before',o,'now',nw,'ends',end,'impl',i?.slice(26,34))}));
