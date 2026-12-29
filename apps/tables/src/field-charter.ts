@@ -24,7 +24,7 @@
  * progress and calls again on its next wake; a step that fails is retried, and after enough failures the charter is
  * marked failed and the body stays a body with no agent — the season never waits on it.
  */
-import { CONTRACTS } from '@agenticprimitives/contracts/deployments/faithchain';
+import { CONTRACTS } from './chain-addresses';
 import { fieldRoleOffer, type RoleOffer } from './field-roles.js';
 import {
   ROOT_AUTHORITY, buildCaveat, buildVaultKeyUseCaveat, buildVaultRecordScopeCaveat,

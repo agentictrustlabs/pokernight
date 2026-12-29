@@ -275,7 +275,7 @@ A2A_TIMEOUT_MS = "20000"
 # See the dev block above. Five minutes of silence before an abandoned seat may be cleared.
 SEAT_IDLE_MS = "300000"
 # The estate's UniversalSignatureValidator — a club's wire is checked against the club's own account with it.
-UNIVERSAL_SIGNATURE_VALIDATOR = "0x0B4B34b21a4E396489344cDFEe1d15F3EDE7AE4E"
+UNIVERSAL_SIGNATURE_VALIDATOR = "0x325a3E9b40687d4Ef96Aa7637317739924598af1"
 # THE MISSION REGISTRY (docs/MISSION-REGISTRY.md): the operator agent the house custodies (house.faithchain.json)
 # and the estate's AgentRegistryBase. The operator's wire is the secret MISSIONS_REGISTRY_WIRE.
 MISSIONS_REGISTRY_SA = "0xD4aAc107CdCC2D363624041B3544Ec92d00A6613"
@@ -312,16 +312,16 @@ ASSET_SYMBOL = "SHQ"
 # paymentReceiptRegistry). HOUSE_SA / HOUSE_DELEGATE come from the pokernight.treasury Smart Agent
 # provisioned as an operator prerequisite (DESIGN.md §10).
 ENTRY_POINT = "0x107060f796bdf2495C6Ce9074ED49fe785bfFE0b"
-AGENT_ACCOUNT_FACTORY = "0xAa0a4B69702145Eb5BBaA3ED3c66919aA1fa7C5c"
-DELEGATION_MANAGER = "0x3BBeCcC7a52E1CE04a3BF7E7404D3BCBF566C490"
-PAYMENT_ENFORCER = "0x17DD386Ecd2844494F96C8829685E4ffde0DF9fd"
-DIGEST_BINDING_ENFORCER = "0x67A707EeAf1bCF0d529ee66E648fD15Dee8bB69E"
+AGENT_ACCOUNT_FACTORY = "0x8FE0d95a9CC678E8e9a89A1164a061594Af49bef"
+DELEGATION_MANAGER = "0xce989BAc7A99F33d4101768F2B09AeA2a1358345"
+PAYMENT_ENFORCER = "0xe34B69eeC41c7207De3053CBF90ae55F22A4CDD3"
+DIGEST_BINDING_ENFORCER = "0x283d25BeDB40e609959B5f8224Ba4afCe4D54884"
 # The other three enforcers a payment mandate composes. All four are required to ASK a player to sign
 # a buy-in mandate: a mandate assembled out of three would be a wider authority than the consent
 # screen showed, so the route refuses by name rather than composing a partial one.
-TIMESTAMP_ENFORCER = "0x5A11D8ff4E5Ef341c66C98dFD2441b5858d8e293"
-ALLOWED_TARGETS_ENFORCER = "0x8421F81d4F5f7f64F2e518d8b2a12ef4C1d11088"
-ALLOWED_METHODS_ENFORCER = "0x2d1C7730D29Ba8aEE1D02f59eF0BBE88b439560e"
+TIMESTAMP_ENFORCER = "0x76dF0b72503277A1e3569D99Dd0087DCA54729BD"
+ALLOWED_TARGETS_ENFORCER = "0xc06d148E6E993C229F6Ae9e979d07A988dF26fA4"
+ALLOWED_METHODS_ENFORCER = "0xd37fb3E8C74e2D3bed57fef089CF5DA676c5d596"
 # Naming, for the OPTIONAL `<label>.treasury` a player may claim when they create a treasury. A
 # treasury is allowed to be nameless and that is the default — the Smart Agent address is its id.
 AGENT_NAME_REGISTRY = "0x9BE6c96F198a7EDaE0Bb80c98A68EB76Cb85a4bC"
@@ -345,10 +345,10 @@ AGENT_NAME_UNIVERSAL_RESOLVER = "0x56B6FBe849356a1D89d024DcA8abf74BF828bF4f"
 MANDATE_MAX_BUY_IN_CHIPS = "200"
 MANDATE_MAX_BUY_INS = "5"
 MANDATE_VALID_SECONDS = "43200"
-PAYMENT_RECEIPT_REGISTRY = "0x40902F79b4E27fA76D4D6642454fE072de8b8565"
+PAYMENT_RECEIPT_REGISTRY = "0x7F5f05C34d6A71f3Ae9DdB43eD3a70E1c2D17e9b"
 # Paymaster that sponsors the house's UserOps. It is in DEV MODE on faithchain (accepts every op)
 # and holds a large EntryPoint deposit, so the house pays no gas of its own.
-SMART_AGENT_PAYMASTER = "0x79347E0FB5958Adc70C59F46808D32216e90d4e1"
+SMART_AGENT_PAYMASTER = "0x042797f43b78800C1Bd6F1a550222293D5Ce835F"
 # The house's own on-chain identity, provisioned by `pnpm provision:house`
 # (scripts/provision-house.mts). Addresses also live in house.faithchain.json at the repo root;
 # both accounts are mode-0 AgentAccounts custodied by ONE EOA whose key is the

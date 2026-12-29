@@ -13,10 +13,10 @@
   },
   "contracts": {
     "entryPoint": "0x107060f796bdf2495C6Ce9074ED49fe785bfFE0b",
-    "agentAccountFactory": "0xAa0a4B69702145Eb5BBaA3ED3c66919aA1fa7C5c",
-    "paymaster": "0x79347E0FB5958Adc70C59F46808D32216e90d4e1",
-    "delegationManager": "0x3BBeCcC7a52E1CE04a3BF7E7404D3BCBF566C490",
-    "paymentReceiptRegistry": "0x40902F79b4E27fA76D4D6642454fE072de8b8565",
+    "agentAccountFactory": "0x8FE0d95a9CC678E8e9a89A1164a061594Af49bef",
+    "paymaster": "0x042797f43b78800C1Bd6F1a550222293D5Ce835F",
+    "delegationManager": "0xce989BAc7A99F33d4101768F2B09AeA2a1358345",
+    "paymentReceiptRegistry": "0x7F5f05C34d6A71f3Ae9DdB43eD3a70E1c2D17e9b",
     "sheqel": "0xa14E4a9447607c1233DcE34dB6Ead47C094f6141",
     "_assetNote": "`sheqel` is THE settlement asset — Poker Night's own and only coin (contracts/src/Sheqel.sol, 6 decimals, open mint), pointed at by ASSET in apps/tables/wrangler.toml. faithchain MockUSDC used to be listed here as `asset`; it is gone, along with LEGACY_ASSET and every table that settled in it. One currency, no conversion.",
     "agentRegistryBase": "0xd6BD744c459F350FCf6A21B5CF8c4F43C92770dC"
@@ -28,10 +28,11 @@
   "sheqelDeployedAt": "2026-09-09T02:28:44.666Z",
   "sheqelSeedTx": "0x869aa7cb2286d9609e4d9b611dad1c1d3c41af60d71e4c4501662bcad6c923ce",
   "personaIdentitySa": "0x9F299c6667c97FEca5F5EB742dD536e0141BE306",
-  "contractsGeneration": 4,
+  "contractsGeneration": 5,
   "_generationNote": "spec 445 (2026-11-11): faithnet re-chartered on contracts generation 4; the generation-1 house agents (service 0x0347e808…, treasury 0xf6F48aF1…, missions registry 0x1cfD1174…) are orphaned history. The Sheqel is unchanged (the card room’s own coin, not part of the factory set).",
   "missionsRegistrySa": "0xD4aAc107CdCC2D363624041B3544Ec92d00A6613",
   "missionsRegistryId": "urn:ap:registry:gamenight-missions",
   "missionsRegistryProvisionedAt": "2026-11-11T11:10:10.126Z",
-  "_missionsRegistry": "The registry operator (controller of urn:ap:registry:gamenight-missions on AgentRegistryBase), custodied by the house custodian. docs/MISSION-REGISTRY.md."
+  "_missionsRegistry": "The registry operator (controller of urn:ap:registry:gamenight-missions on AgentRegistryBase), custodied by the house custodian. docs/MISSION-REGISTRY.md.",
+  "_generation5Note": "2026-12-28: the same accounts at the same addresses, moved in place to contracts generation 5. No account was replaced."
 }
